@@ -1,4 +1,19 @@
-# FCMS — منصة الصرافة (ربط شركات الصرافة والمصارف)
+# FCMS — Foreign Currency Management System
+
+**English summary.** A platform that connects a central bank, commercial banks and licensed exchange companies to manage the sale of foreign currency to individuals. Each party gets its own dashboard and role-based workflow:
+
+- **Central bank:** publishes exchange rates, monitors activity and gives final approval on sales.
+- **Commercial banks:** reserve the dinar equivalent, fund exchange-company accounts and notify the central bank.
+- **Exchange companies:** enter daily contracts and serve citizens (cash, transfers, card top-ups).
+- **Citizens:** book with an exchange company by rate and service type.
+
+**Stack:** Laravel · Vue 3 · Inertia.js · REST API. Install steps and demo logins for every role are below (in Arabic).
+
+Built by [Mohamed Ashaibi](https://ashaibi.com).
+
+---
+
+## FCMS — منصة الصرافة (ربط شركات الصرافة والمصارف)
 
 نظام يربط **مصرف ليبيا المركزي (CBL)**، **المصارف التجارية**، و**شركات الصرافة** لتنظيم بيع النقد الأجنبي للأفراد (الأغراض الشخصية)، مبني بـ **Laravel** و **Vue 3** مع **Inertia.js**.
 
